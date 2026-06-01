@@ -238,7 +238,7 @@ python s7_server.py -p 2000            # 使用非标准端口（一般不推荐
 ### Q2: python-snap7 安装失败
 - 确保使用的是 64 位 Python
 - 尝试更新 pip: `python -m pip install --upgrade pip`
-- 如仍失败，可到 [Snap7 官网](http://snap7.sourceforge.net/) 下载 Windows  二进制包，将 `snap7.dll` 放入系统 PATH 或脚本同目录
+- 如仍失败，可到 [Snap7 官网](http://snap7.sourceforge.net/) 下载 Windows  二进 制包，将 `snap7.dll` 放入系统 PATH 或脚本同目录
 
 ### Q3: 如何模拟更多的数据点？
 - 直接修改 `s7_server.py` 中的 `AREA_CONFIG` 字典，增加 DB 块或扩大区域大小
