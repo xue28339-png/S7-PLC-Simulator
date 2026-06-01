@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c ' *)",
+      "Bash(python -c ' *)",
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "Bash(claude --model)",
+      "Bash(claude.exe --model)",
+      "Bash(where claude *)",
+      "Bash(ls -la \"D:/RNTEC/EOL软件/Pack/郑州日产DT2582/资料/UDS调查诊断表/\")",
+      "Read(//d/RNTEC/EOL软件/Pack/郑州日产DT2582/资料/UDS调查诊断表/**)",
+      "Bash(find \"D:/RNTEC/EOL软件/Pack/郑州日产DT2582/资料\" -type f -o -type d | head -100)",
+      "Read(//d/RNTEC/EOL软件/Pack/郑州日产DT2582/资料/**)"
+    ]
+  }
+}
